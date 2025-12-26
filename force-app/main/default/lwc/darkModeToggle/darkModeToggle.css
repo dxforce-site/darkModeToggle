@@ -1,0 +1,6 @@
+/* Container defaults */
+.dark-mode-toggle-container {
+    display: inline-block;
+    background-color: var(--dxp-g-brand);
+    border-radius: var(--slds-c-button-radius-border, var(--sds-c-button-radius-border, var(--dxp-s-button-radius-border, 0.25em)));
+}

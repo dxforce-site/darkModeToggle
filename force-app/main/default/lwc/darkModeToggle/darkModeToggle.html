@@ -1,0 +1,27 @@
+<template>
+    <div class="dark-mode-toggle-container">
+        <!-- Dark Mode Active (Use Border-Inverse for dark bg) -->
+        <template lwc:if={isDark}>
+            <lightning-button-icon 
+                icon-name="utility:toggle" 
+                alternative-text="ライトモードに戻す" 
+                class="btn-mode-dark"
+                variant="border-inverse"
+                onclick={handleToggleClick}
+                tooltip="ライトモードに戻す">
+            </lightning-button-icon>
+        </template>
+        
+        <!-- Light Mode Active (Use Border-Filled for light bg) -->
+        <template lwc:else>
+            <lightning-button-icon 
+                icon-name="utility:toggle" 
+                alternative-text="ダークモードに切り替え" 
+                class="btn-mode-light"
+                variant="border-filled"
+                onclick={handleToggleClick}
+                tooltip="ダークモードに切り替え">
+            </lightning-button-icon>
+        </template>
+    </div>
+</template>

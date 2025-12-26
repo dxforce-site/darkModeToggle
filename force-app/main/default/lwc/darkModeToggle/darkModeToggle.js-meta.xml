@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>65.0</apiVersion>
+    <isExposed>true</isExposed>
+    <masterLabel>Dark Mode Toggle</masterLabel>
+    <description>LWRに対応したダークモード切り替え</description>
+    <targets>
+        <target>lightningCommunity__Page</target>
+        <target>lightningCommunity__Default</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightningCommunity__Default">
+            <property name="colorRoot" type="Color" label="基本: ページ背景 (--dxp-g-root)" />
+            <property name="colorText" type="Color" label="基本: 基本テキスト (--dxp-g-root-contrast)" />
+            <property name="colorBrand" type="Color" label="基本: ブランド色 (--dxp-g-brand)" />
+            <property name="colorBrandContrast" type="Color" label="基本: ブランド前景色 (--dxp-g-brand-contrast)" />
+            <property name="iconColorForeground" type="Color" label="基本: アイコン色 (Dark Mode) (--slds-c-icon-color-foreground)" />
+            <property name="iconColorForegroundLight" type="Color" label="基本: アイコン色 (Light Mode) (--slds-c-icon-color-foreground)" />
+
+            <property name="recListHeaderBg" type="Color" label="リストヘッダ/フッタ背景" />
+            <property name="recListRowHoverColor" type="Color" label="テーブル行(Hover)" />
+            <property name="flowSurfaceBg" type="Color" label="画面フロー背景" />
+            <property name="globalBorder" type="Color" label="グローバルボーダー" />
+
+            <property name="textHead1" type="Color" label="H1 ヘッダー" />
+            <property name="textHead2" type="Color" label="H2 ヘッダー" />
+            <property name="textHead3" type="Color" label="H3 ヘッダー" />
+            <property name="textHead4" type="Color" label="H4 ヘッダー" />
+            <property name="textHead5" type="Color" label="H5 ヘッダー" />
+            <property name="textHead6" type="Color" label="H6 ヘッダー" />
+            <property name="textBody" type="Color" label="パラグラフ 1 (本文)" />
+            <property name="textBodySmall" type="Color" label="パラグラフ 2 (小)" />
+
+            <property name="linkText" type="Color" label="リンク色" />
+            <property name="linkTextHover" type="Color" label="リンク色 (Hover)" />
+
+            <property name="formLabel" type="Color" label="フォーム: ラベル" />
+            <property name="formPlaceholder" type="Color" label="フォーム: プレースホルダー" />
+            <property name="formInputText" type="Color" label="フォーム: 入力文字" />
+            <property name="formInputTextFocus" type="Color" label="フォーム: 入力文字(Focus)" />
+            <property name="formBg" type="Color" label="フォーム: 背景" />
+            <property name="formBgFocus" type="Color" label="フォーム: 背景(Focus)" />
+            <property name="formBorder" type="Color" label="フォーム: 境界線" />
+            <property name="formBorderFocus" type="Color" label="フォーム: 境界線(Focus)" />
+            <property name="checkBg" type="Color" label="チェックボックス: 背景" />
+            <property name="checkBgOn" type="Color" label="チェックボックス: 背景(On)" />
+            <property name="checkBorder" type="Color" label="チェックボックス: 境界線" />
+            <property name="checkBorderOn" type="Color" label="チェックボックス: 境界線(On)" />
+
+            <property name="dropText" type="Color" label="ドロップダウン: 文字" />
+            <property name="dropBg" type="Color" label="ドロップダウン: 背景" />
+            <property name="dropTextHover" type="Color" label="ドロップダウン: 文字(Hover)" />
+            <property name="dropBgHover" type="Color" label="ドロップダウン: 背景(Hover)" />
+            <property name="dropBorder" type="Color" label="ドロップダウン: 境界線" />
+
+            <property name="btnPriBg" type="Color" label="ボタン[1]: 背景" />
+            <property name="btnPriBorder" type="Color" label="ボタン[1]: 境界線" />
+            <property name="btnPriText" type="Color" label="ボタン[1]: 文字" />
+            <property name="btnPriBgHover" type="Color" label="ボタン[1]: 背景(Hover)" />
+            <property name="btnPriBorderHover" type="Color" label="ボタン[1]: 境界線(Hover)" />
+            <property name="btnPriTextHover" type="Color" label="ボタン[1]: 文字(Hover)" />
+            <property name="btnPriBgFocus" type="Color" label="ボタン[1]: 背景(Focus)" />
+            <property name="btnPriBorderFocus" type="Color" label="ボタン[1]: 境界線(Focus)" />
+            <property name="btnPriTextFocus" type="Color" label="ボタン[1]: 文字(Focus)" />
+
+            <property name="btnSecBg" type="Color" label="ボタン[2]: 背景" />
+            <property name="btnSecBorder" type="Color" label="ボタン[2]: 境界線" />
+            <property name="btnSecText" type="Color" label="ボタン[2]: 文字" />
+            <property name="btnSecBgHover" type="Color" label="ボタン[2]: 背景(Hover)" />
+            <property name="btnSecBorderHover" type="Color" label="ボタン[2]: 境界線(Hover)" />
+            <property name="btnSecTextHover" type="Color" label="ボタン[2]: 文字(Hover)" />
+            <property name="btnSecBgFocus" type="Color" label="ボタン[2]: 背景(Focus)" />
+            <property name="btnSecBorderFocus" type="Color" label="ボタン[2]: 境界線(Focus)" />
+            <property name="btnSecTextFocus" type="Color" label="ボタン[2]: 文字(Focus)" />
+
+            <property name="btnTerBg" type="Color" label="ボタン[3]: 背景" />
+            <property name="btnTerBorder" type="Color" label="ボタン[3]: 境界線" />
+            <property name="btnTerText" type="Color" label="ボタン[3]: 文字" />
+            <property name="btnTerBgHover" type="Color" label="ボタン[3]: 背景(Hover)" />
+            <property name="btnTerBorderHover" type="Color" label="ボタン[3]: 境界線(Hover)" />
+            <property name="btnTerTextHover" type="Color" label="ボタン[3]: 文字(Hover)" />
+            <property name="btnTerBgFocus" type="Color" label="ボタン[3]: 背景(Focus)" />
+            <property name="btnTerBorderFocus" type="Color" label="ボタン[3]: 境界線(Focus)" />
+            <property name="btnTerTextFocus" type="Color" label="ボタン[3]: 文字(Focus)" />
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>
